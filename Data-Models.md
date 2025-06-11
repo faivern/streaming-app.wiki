@@ -14,7 +14,7 @@ genres: string[]
 description: string
 rating: number
 
-# 📂 List
+📂 List
 
 id: number
 title: string
@@ -23,7 +23,7 @@ publicUrl: string
 createdAt: string
 userId: number
 
-# 👤 User
+👤 User
 
 id: number
 email: string
