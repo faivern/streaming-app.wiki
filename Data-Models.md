@@ -13,21 +13,3 @@ coverImageUrl: string
 genres: string[]
 description: string
 rating: number
-```ts
-## 📂 List
-```ts
-id: number
-title: string
-movies: Movie[]
-publicUrl: string
-createdAt: string
-userId: number
-```ts
-## 👤 User
-```ts
-id: number
-email: string
-passwordHash: string
-displayName: string
-createdAt: string
-```ts
