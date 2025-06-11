@@ -14,8 +14,8 @@ genres: string[]
 description: string
 rating: number
 
-📂 List
-
+## 📂 List
+```ts
 id: number
 title: string
 movies: Movie[]
@@ -23,8 +23,8 @@ publicUrl: string
 createdAt: string
 userId: number
 
-👤 User
-
+## 👤 User
+```ts
 id: number
 email: string
 passwordHash: string
