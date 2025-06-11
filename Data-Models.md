@@ -1,24 +1,35 @@
 # Data Models
 
-## Movie
+## Overview
+This page outlines the data structures used across the application, both in frontend TypeScript and backend models.
+
+## 🎬 Movie
 ```ts
 id: number
 name: string
 releaseDate: string
 platforms: string[]
+coverImageUrl: string
+genres: string[]
+description: string
+rating: number
 
-# List
+# 📂 List
 
 id: number
 title: string
 movies: Movie[]
 publicUrl: string
+createdAt: string
+userId: number
 
-# User
+# 👤 User
 
 id: number
 email: string
 passwordHash: string
+displayName: string
+createdAt: string
 
 ---
 
@@ -34,3 +45,4 @@ passwordHash: string
 ## v0.2.0 (upcoming)
 - Add user list support
 - Create/share personal lists
+
