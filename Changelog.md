@@ -9,8 +9,14 @@
 - Created basic MovieList component in React
 ```
 
-## v1.0.1 (upcoming)
+## v1.0.1
 ```ts
-- Add user list support
-- Create/share personal lists
+- Carousel component
+- added backdrop image of trending movies/series
+- Title, Rating, Description
+```
+
+## v1.0.2 (upcoming)
+```ts
+- add header
 ```
