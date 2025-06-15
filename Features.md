@@ -3,9 +3,8 @@
 ## 🎯 Core Functionality
 - User registration and authentication
 - Search for movies/TV series using TMDB
-- Add/remove titles from bucket list
+- Add/remove titles from list
 - Categorize into personal lists
-- Mark as watched
 - Filter by genre, popularity, upcoming
 
 ## 📩 Notifications
@@ -13,7 +12,7 @@
 - Platform availability (optional, by region)
 
 ## 📢 Sharing
-- Share custom lists with unique URLs
+- Share custom lists
 - View others' public lists
 
 ## 🧠 Suggestions
