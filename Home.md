@@ -7,5 +7,4 @@ MovieBucket is a movie and TV series bucket list application. Users can search, 
 - [User Flows](./User-Flows)
 - [Wireframes](./Wireframes)
 - [Technical Overview](./Technical-Overview)
-- [Data Models](./Data-Models)
 - [Changelog](./Changelog)
